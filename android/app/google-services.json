@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "252176043298",
+    "project_id": "mini-kahoot-4132b",
+    "storage_bucket": "mini-kahoot-4132b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:252176043298:android:6dfacbce8f54b27b3ce97b",
+        "android_client_info": {
+          "package_name": "com.example.kahootyeah"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "252176043298-m560psqbg5eiu2usrbme2ct0f5etrmeq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWsnLj-p-933smzbHdwg3cPSbeK8iCsgo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "252176043298-m560psqbg5eiu2usrbme2ct0f5etrmeq.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
